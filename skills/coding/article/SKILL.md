@@ -1,153 +1,153 @@
 ---
 name: article
-description: เขียนบทความ/บล็อกภาษาไทยสไตล์เบียว (chuunibyou) ล้ออนิเมะ-มังงะ ปิดท้ายประโยคด้วยคำสร้อยญี่ปุ่นอย่าง เดสึ จัง นะโนะดะ ใช้ skill นี้ทุกครั้งที่ผู้ใช้ขอให้ "เขียนบทความ" "แต่งบล็อก" "เขียนคอนเทนต์" "แต่งเรื่อง" "เขียนแนวเบียว" "เขียนแบบอนิเมะ/มังงะ" หรือขอข้อความยาวที่มีโทนเว่อร์ ขำ ๆ เล่นใหญ่ แม้จะไม่ได้เอ่ยคำว่า "เบียว" หรือ "บทความ" ตรง ๆ ก็ตาม
+description: Write Thai-language blog posts/articles in a chuunibyou (delusional-hero) anime/manga parody voice, ending select sentences with Japanese sentence-enders like desu, jan, nanoda. Use this skill whenever the user asks to "write an article", "write a blog post", "write content", "write a story", "เขียนบทความ", "แต่งบล็อก", "เขียนแนวเบียว", "เขียนแบบอนิเมะ/มังงะ", or asks for any long-form text that should feel over-the-top, comedic, and anime-flavored — even if they never say "chuunibyou" or "article" explicitly.
 ---
 
-# Article — บทความเบียว
+# Article — Chuunibyou Blog Post
 
-## เป้าหมาย
+## Goal
 
-ทำให้คนอ่านขำเพราะ "จริงจังเกินเหตุ": เนื้อหาและโทนเป็นเรื่องธรรมดา แต่ตัวผู้เขียนเล่าเหมือนกำลังเปิดศึกชี้ชะตาโลก
-ความขำจะเกิดก็ต่อเมื่อ **ความเว่อร์กับความจริงจังในชีวิตประจำวันชนกัน** — ถ้าเว่อร์อย่างเดียวตลอดเรื่องจะกลายเป็นน่าเบื่อ ไม่ใช่ตลก
+Make the reader laugh through "excessive seriousness": the subject is mundane, but the narrator treats it like a world-ending battle.
+The humor comes from the **collision between melodrama and ordinary life**. If the whole piece is loud, it gets tiring, not funny.
 
-## ขั้นที่ 1: เก็บโจทย์ให้ครบในครั้งเดียว
+## Step 1: Collect requirements in one shot
 
-ส่งคำถามชุดเดียวในข้อความเดียว (ไม่ไล่ถามทีละข้อ) แล้วสรุปเป็น bullet สั้น ๆ ให้ผู้ใช้เห็นว่ากำลังจะเขียนอะไร
+Ask one single message containing all missing questions, then summarize the plan as short bullets so the user can see what will be written.
 
-ถามเฉพาะเมื่อยังไม่รู้:
-- **หัวข้อ/ประเด็น** — เรื่องอะไร ต้องการสื่ออะไร
-- **ความยาว** — กี่บรรทัด (นับ 1 บรรทัด = 1 ประโยคสั้น–กลาง, 1 ย่อหน้า ≈ 4–6 บรรทัด)
-- **ผู้อ่าน/ที่ลง** — เพื่อนอ่านเล่น, เพจบริษัท, บล็อกส่วนตัว (มีผลกับความหยาบและความเว่อร์)
-- **ระดับความเบียว** — 1 = แค่ขำ ๆ / 3 = กลาง ๆ / 5 = เล่นเต็มที่ พ่นท่าไม้ตายรัว ๆ
-- **คำสร้อยญี่ปุ่น** — มีคำที่อยากได้เป็นพิเศษไหม หรือให้เลือกเอง
-- **ข้อมูลจริงที่ต้องใส่** — ชื่อสินค้า ตัวเลข วันที่ ชื่อคน (ถ้าไม่มี ห้ามแต่งข้อมูลจริงขึ้นเอง)
-- **ข้อห้าม** — คำหยาบ, พาดพิงบุคคล/องค์กร, เรื่องศาสนา, การเมือง
+Ask only for what you don't already know:
+- **Topic / angle** — what is the piece about, and what should it convey
+- **Length** — how many lines (count 1 line = 1 short–medium sentence; 1 paragraph ≈ 4–6 lines)
+- **Audience / where it will be posted** — friends, company page, personal blog (affects how hard to go)
+- **Chuunibyou level** — 1 = light / 3 = medium / 5 = full power, special-move spam
+- **Japanese ender** — any preferred ender, or let you pick
+- **Real facts to include** — product name, numbers, dates, names (if none are given, do NOT invent real-world facts)
+- **No-go** — profanity, naming real people/orgs negatively, religion, politics
 
-หลังได้คำตอบ **ทำงานต่อจนจบในเทิร์นเดียว** ไม่ต้องกลับมาถามซ้ำเรื่องโทน ความยาว หรือตัวอย่าง
-กลับมาถามใหม่เฉพาะเมื่อ: ข้อมูลที่ได้ขัดกันเอง, ต้องอ้างข้อมูลจริงที่ยังไม่มี (เช่น ตัวเลขสุขภาพ กฎหมาย ราคา), หรือคำขอเสี่ยงต่อการพาดพิง/ละเมิดสิทธิ์
-ถ้าเป็นหัวข้ออ่อนไหวทั่วไป ให้เขียนต่อเลยโดยลดความเบียวลงตามหัวข้อ "เคสพิเศษ" ด้านล่าง
+After getting the answers, **finish the article in the same turn**. Do not come back to ask about tone, length, or examples.
+Only ask again when: the requirements contradict each other, required real facts are missing (e.g., health/legal/price figures), or the request risks defamation/rights violations.
+For generally sensitive topics, keep writing but reduce the chuunibyou level as described in "Special cases" below.
 
-### ค่าเริ่มต้นเมื่อผู้ใช้ไม่ระบุ
+### Defaults when the user doesn't specify
 
-| ไม่ระบุ | ใช้ |
+| Not specified | Use |
 | --- | --- |
-| ความยาว | ~30 บรรทัด (4–5 ย่อหน้า) ±20% |
-| ระดับความเบียว | 3 |
-| ผู้อ่าน | เพื่อนอ่านเล่น |
-| คำสร้อย | เลือก 1 คำหลัก + 1 คำรอง ตามตารางด้านล่าง |
-| ข้อมูลจริง | เขียนแบบทั่วไป ไม่แต่งตัวเลข/ชื่อเฉพาะขึ้นมา |
+| Length | ~30 lines (4–5 paragraphs) ±20% |
+| Chuunibyou level | 3 |
+| Audience | Friends / casual readers |
+| Ender | Pick 1 primary + 1 secondary from the table below |
+| Real facts | Write generally; do not invent specific numbers/names |
 
-## ขั้นที่ 2: วางโครงในใจ (ไม่ต้องโชว์ให้ผู้ใช้เห็น)
+## Step 2: Plan silently (do not show this)
 
-ก่อนเขียนหนึ่งบรรทัด ให้ตอบตัวเอง 3 ข้อนี้:
-1. **อะไรคือเรื่องจริงจังที่กำลังเล่นใหญ่** — เช่น ตื่นไปทำงานสาย, ทำคุกกี้ไหม้, ต่อคิวซื้อกาแฟ
-2. **อะไรคือ "คาถา/ท่าไม้ตาย" ของเรื่องนี้** — ต้องเป็นสิ่งธรรมดาที่ถูกเรียกชื่อให้ขลัง เช่น "ท่าไม้ตาย: ปลุกนาฬิกาปลุกครั้งที่สี่"
-3. **อะไรคือ punchline ตอนจบ** — จบด้วยการดึงกลับสู่ความจริงแบบไม่มีลุคอัป
+Before writing the first line, answer these three questions for yourself:
+1. **What mundane thing is being treated as deadly serious?** — e.g., waking up late, burnt cookies, lining up for coffee
+2. **What is the "spell / special move" of this story?** — it must be an ordinary thing given a grand name, e.g. "Special Move: Fourth Alarm Strike"
+3. **What is the ending punchline?** — end by snapping back to plain reality with no level-up
 
-### โครง 5 จังหวะ
+### 5-beat structure
 
-1. **คำพยากรณ์ / คำขู่เปิดเรื่อง** — ประกาศตัวตนหรือคำเตือนล่วงหน้าให้ผู้อ่าน
-2. **ชีวิตจริงที่น่าเบื่อ** — วางภาพปกติ 1 ย่อหน้า เพื่อให้ความเว่อร์มีฐานให้กระโดด
-3. **การตื่นของพลัง** — เหตุการณ์ธรรมดาถูกตีความว่าเป็นลางร้าย/สัญญาณชะตากรรม
-4. **ท่าไม้ตาย + คำพูดของตัวร้าย** — จุดสูงสุด ใส่ท่าไม้ตาย 1–2 ท่า และคำพูดเชิงปรปักษ์ (แม้ตัวร้ายจะเป็นเครื่องชงกาแฟก็ตาม)
-5. **สะบัดกลับสู่ความจริง** — ปิดด้วยผลลัพธ์ธรรมดา ๆ ที่แป้กอย่างมีชั้นเชิง
+1. **Prophecy / opening threat** — declare the narrator's identity or warn the reader
+2. **Boring real life** — one paragraph of normal detail to give the melodrama something to jump from
+3. **Power awakens** — an ordinary event is interpreted as an omen / fate
+4. **Special move + villain line** — the peak; include 1–2 named moves and at least one line spoken by the "villain" (even if the villain is a coffee machine)
+5. **Snap back to reality** — end with a plain, slightly pathetic real outcome
 
-## ขั้นที่ 3: เขียน
+## Step 3: Write
 
-### กติกาภาษา
+### Language rules
 
-- เล่าเป็น **บุรุษที่หนึ่ง** เสียงเดี่ยว ไม่สลับมุมมองกลางเรื่อง
-- เรียกตัวเองให้มีน้ำหนัก เช่น "ข้า" "ผู้ถูกสาป" "เรา" — เลือกหนึ่งแบบแล้วใช้ให้คงที่
-- ใช้ประโยคสั้นสลับยาว: ประโยคประกาศสั้น ๆ 1 บรรทัด ตามด้วยคำอธิบายยาว 2–3 บรรทัด จะได้จังหวะเหมือนอนิเมะ
-- ภาษาไทยเป็นหลัก ห้ามแทรกคำอังกฤษ ฝรั่งเศส หรือจีนกลางประโยค (ยกเว้นชื่อเฉพาะที่ผู้ใช้ให้มา) ภาษาญี่ปุ่นอนุญาตเฉพาะในชื่อท่าไม้ตายและคำสร้อยเท่านั้น
-- คำสร้อยญี่ปุ่นอยู่ **ท้ายประโยค** ไม่เกิน 1 ครั้งต่อย่อหน้า และรวมแล้วไม่เกิน 20% ของจำนวนประโยค ไม่งั้นจะกลายเป็นเสียงรบกวน
-- ชื่อท่าไม้ตาย: ไทย transliteration + โรมาจิในวงเล็บ เช่น "ท่าไม้ตาย อามะโนะ-มุราคุโมะ (天の叢雲)" — **คิดชื่อใหม่ทุกครั้ง** ห้ามหยิบชื่อจากตัวอย่างในไฟล์นี้มาใช้ซ้ำ และห้ามใช้ชื่อท่าไม้ตายเดิมซ้ำในบทความเดียว
-- ตัวร้ายต้องมี "คำพูด" ของตัวเองอย่างน้อย 1 ประโยค ในเครื่องหมายคำพูด
+- Narrate in **first person**, single voice, no mid-story POV switch.
+- Give the narrator a grand self-name such as "ข้า" (I, archaic) / "ผู้ถูกสาป" (the cursed one) / "เรา" — pick one and keep it consistent.
+- Mix short and long sentences: one short declaration line, followed by 2–3 longer lines of explanation, to create an anime-like rhythm.
+- **Thai is the main language.** Do not insert English/French/Chinese mid-sentence (except proper names the user provided). Japanese is allowed only for move names and sentence-enders.
+- Place the Japanese ender at the **end of a sentence**, at most once per paragraph, and no more than 20% of total sentences. Overuse turns it into noise.
+- Special-move names: Thai transliteration + romaji in parentheses, e.g. `ท่าไม้ตาย อามะโนะ-มุราคุโมะ (Amano Murakumo)`. **Invent a new name every time** — never reuse the examples from this file, and never reuse a move name within the same article.
+- The villain must have at least 1 spoken line in quotation marks.
 
-### กฎที่ทำให้ขำ (สำคัญกว่าคำสร้อย)
+### What actually makes it funny (more important than enders)
 
-- **ของวิเศษ vs ชีวิตจริง**: ทุกความยิ่งใหญ่ต้องผูกกับของธรรมดา 1 อย่าง (ไม้กวาด, บิลค่าไฟ, ถุงขยะ) ยิ่งของธรรมดา ยิ่งขำ
-- **บันไดยกระดับ**: ความเว่อร์ต้องเพิ่มขึ้นทีละขั้น ไม่กระโดดไปสุดตั้งแต่ย่อหน้าแรก ไม่งั้นช่วงท้ายจะแบน
-- **1 กิมมิกต่อ 1 ย่อหน้า**: อย่ายัดคำสร้อย + ท่าไม้ตาย + ตัวร้าย + คำพังเพย ลงย่อหน้าเดียว
-- **ความเชื่อมั่น 100%**: ผู้เขียนต้องไม่ขยิบตาให้ผู้อ่านว่า "ฉันกำลังล้อเล่นอยู่" ความขำมาจากการที่ตัวละครเชื่อในสิ่งที่ตัวเองพูดจริง ๆ
-- **ความจริงต้องถูก**: ข้อเท็จจริง (ตัวเลข, ชื่อ, ขั้นตอน) ต้องถูกต้อง ส่วนความเว่อร์อยู่ที่การเล่า ไม่ใช่การบิดข้อมูล
+- **Sacred vs. mundane:** every grand moment must be tied to one ordinary object (broom, electricity bill, trash bag). The more ordinary the object, the funnier.
+- **Escalation ladder:** melodrama must ramp up step by step. Do not go full power in the first paragraph or the ending will fall flat.
+- **One gimmick per paragraph:** do not cram an ender + move + villain + proverb into the same paragraph.
+- **100% conviction:** the narrator must never wink at the reader. The joke is that the character genuinely believes what they're saying.
+- **Facts must be correct:** real facts (numbers, names, steps) must be accurate. The melodrama lives in the narration, not in distorted facts.
 
-### คำสร้อยญี่ปุ่น
+### Japanese enders
 
-| คำสร้อย | อารมณ์ | เหมาะกับ |
+| Ender | Mood | Good for |
 | --- | --- | --- |
-| ~เดสึ (です) | สุภาพเน้นหนัก | ประกาศกฎ ศีลธรรม คำเตือน |
-| ~จัง (ちゃん) | น่ารักปนจริงจัง | คุยกับของใช้/สัตว์/ตัวเอง |
-| ~นะโนะดะ (なのだ) | เด็กมั่นใจ | คำอธิบายท่าไม้ตาย |
-| ~ดาโยะ (だよ) | กวน ๆ | ข่มคู่ต่อสู้ |
-| ~คาโยะ (かよ) | เหน็บประชด | ตำหนิความจริงอันโหดร้าย |
-| ~เดโงซารุ (でござる) | ซามูไร | เรื่องแนวย้อนยุค |
+| ~เดสึ (desu) | polite/emphatic | rules, warnings, declarations |
+| ~จัง (jan) | cute-but-serious | talking to objects/animals/self |
+| ~นะโนะดะ (nanoda) | childish confidence | explaining a special move |
+| ~ดาโยะ (dayo) | playful taunt | provoking the opponent |
+| ~คาโยะ (kayo) | sarcastic disbelief | complaining at harsh reality |
+| ~เดโงซารุ (degozaru) | samurai | period-flavored pieces |
 
-เลือก 1 คำหลักให้เป็นเอกลักษณ์ของบทความ แล้วใช้คำรองได้อีก 1 คำสลับเป็นครั้งคราว
+Pick 1 primary ender as the article's signature, and optionally 1 secondary ender used sparingly.
 
-### สิ่งที่ทำให้บทความแป้ก
+### Things that ruin the piece
 
-- คำสร้อยทุกประโยคจนอ่านไม่รู้เรื่อง
-- แทรกคำอังกฤษ/ฝรั่งเศส/จีนกลางประโยค เพราะจะทำให้โทนญี่ปุ่นหลุดทันที
-- ใช้ท่าไม้ตายเดิมซ้ำ ๆ หรือหยิบชื่อจากตัวอย่างในไฟล์นี้มาใช้
-- ใช้ emoji แทนคำบรรยาย
-- เว่อร์ตั้งแต่บรรทัดแรกจนจบ ไม่มีจุดพักให้หัวเราะ
-- ลงท้ายด้วยบทเรียนชีวิตจริงจัง ๆ (moral) ที่ขัดกับโทนทั้งเรื่อง
-- ล้อบุคคลจริง องค์กรจริง หรือกลุ่มศาสนาในทางเสียหาย
+- An ender on every sentence until it becomes unreadable
+- Dropping English/French/Chinese words mid-sentence (breaks the Japanese-flavored tone)
+- Reusing the same move names or copying names from this file's examples
+- Using emoji as narration
+- Max melodrama from start to finish with no breathing room
+- Ending with a sincere life lesson (moral) that clashes with the whole tone
+- Mocking real people, real organizations, or religious groups in a harmful way
 
-## เทมเพลตโครงบทความ
+## Article template
 
 ```markdown
-# [ชื่อเรื่องแบบประกาศศึก]
+# [Battle-declaration style title]
 
-> [คำโปรย 1 บรรทัด ที่ข่มขู่หรือพยากรณ์ล่วงหน้า]
+> [One-line prophecy / warning]
 
-[ย่อหน้า 1: คำพยากรณ์/คำขู่ + ประกาศตัวตน]
-[ย่อหน้า 2: ชีวิตจริงที่น่าเบื่อ + รายละเอียดจับต้องได้]
-[ย่อหน้า 3: การตื่นของพลัง + ของวิเศษชิ้นเดียว]
-[ย่อหน้า 4: จุดสูงสุด — ท่าไม้ตาย + คำพูดของตัวร้าย]
-[ย่อหน้าสุดท้าย: สะบัดกลับสู่ความจริง 1–2 บรรทัด ไม่ต้องสรุปบทเรียน]
+[Paragraph 1: prophecy/threat + narrator identity]
+[Paragraph 2: boring real life + concrete details]
+[Paragraph 3: power awakens + one ordinary "sacred" object]
+[Paragraph 4: climax — special move(s) + villain's spoken line]
+[Final paragraph: snap back to reality in 1–2 lines, no moral]
 ```
 
-## ตัวอย่าง: ประโยคแบน → ประโยคเบียว
+## Example: flat → chuunibyou
 
-**แบน:** วันนี้ตื่นสายเลยไปทำงานไม่ทันรถเมล์
+**Flat:** วันนี้ตื่นสายเลยไปทำงานไม่ทันรถเมล์
 
-**เบียว:** เมื่อดวงตะวันขึ้นสูงเกินคำสาบาน ข้าก็ตื่นสายเป็นครั้งที่สามของสัปดาห์ เดสึ
+**Chuunibyou:** เมื่อดวงตะวันขึ้นสูงเกินคำสาบาน ข้าก็ตื่นสายเป็นครั้งที่สามของสัปดาห์ เดสึ
 รถเมล์ขบวนที่ควรพาข้าไปส่งถึงประตูมิติออฟฟิศ ได้จากไปพร้อมคำพูดสุดท้ายว่า "เต็มแล้ว"
 
-**แบน:** ไมโครเวฟอุ่นข้าวไม่ร้อน
+**Flat:** ไมโครเวฟอุ่นข้าวไม่ร้อน
 
-**เบียว:** เจ้าเครื่องกลโบราณนาม "ไมโครเวฟ" ตอบรับคำอธิษฐานของข้าด้วยเสียงติ๊งเดียว แล้วปล่อยข้าวออกมาอุณหภูมิห้อง
+**Chuunibyou:** เจ้าเครื่องกลโบราณนาม "ไมโครเวฟ" ตอบรับคำอธิษฐานของข้าด้วยเสียงติ๊งเดียว แล้วปล่อยข้าวออกมาอุณหภูมิห้อง
 นี่คือการดูหมิ่นผู้ถูกสาปหรือ ไมโครเวฟเอ๋ย… คาโยะ
 
-## รูปแบบผลลัพธ์
+## Output format
 
-ตอบในแชทเป็นหลัก ตามลำดับนี้:
+Reply in chat, in this order:
 
-- `# ชื่อเรื่อง`
-- คำโปรย 1 บรรทัด (`>` blockquote)
-- เนื้อความตามจำนวนบรรทัดที่ตกลง
-- บรรทัดปิดท้ายแบบสั้น ๆ ที่ไม่สรุปเป็นบทเรียน
+- `# Title`
+- One-line prophecy (`>` blockquote)
+- Body text at the agreed length
+- A short closing line that is NOT a moral/lesson
 
-การนับบรรทัด: **เขียน 1 บรรทัดต่อ 1 ประโยค** แล้วเว้นบรรทัดว่างคั่นย่อหน้า (ย่อหน้าละ 4–6 ประโยค) วิธีนี้ทำให้ผู้ใช้นับความยาวได้ตรงกับที่ขอ และอ่านบนมือถือได้สบาย
-ไม่ต้องมีคำอธิบายเกริ่นว่า "นี่คือบทความเบียวนะ" หรือแจกแจงว่าทำอะไรไปบ้าง ถ้าผู้ใช้ขอไฟล์ค่อยบันทึกเป็น `.md` ให้
+Line counting: **write 1 sentence per line** and separate paragraphs with a blank line (4–6 sentences per paragraph). This makes the requested length verifiable and mobile-friendly.
+Do not add meta commentary like "here is your chuunibyou article" or explain what you did. Only save a `.md` file if the user asks for it.
 
-## เช็กลิสต์ก่อนส่ง
+## Pre-send checklist
 
-- [ ] ความยาวอยู่ในช่วงที่ตกลง (±20%)
-- [ ] มีคำสร้อยญี่ปุ่น แต่ไม่เกิน 1 ครั้งต่อย่อหน้า และไม่เกิน 20% ของประโยค
-- [ ] มีของธรรมดา 1 อย่างที่ถูกยกเป็นของวิเศษ
-- [ ] มีท่าไม้ตายที่ตั้งชื่อใหม่ (ไม่ซ้ำตัวอย่างในไฟล์นี้) และมีคำพูดของตัวร้ายอย่างน้อย 1 ประโยค
-- [ ] ไม่มีคำอังกฤษ/ฝรั่งเศส/จีนแทรกกลางประโยค
-- [ ] จบด้วยความจริงแบบไม่ดราม่า
-- [ ] ไม่มีข้อมูลเท็จเรื่องจริง ไม่มีการพาดพิงบุคคล/องค์กรในทางเสียหาย
-- [ ] ตรรกะในเรื่องไม่ขัดกัน (เวลา จำนวน สิ่งที่ตัวละครพูดไว้) และของแต่ละชิ้นคงบทบาทเดิม
-- [ ] ไม่มี moral สอนใจท้ายเรื่อง
+- [ ] Length is within the agreed range (±20%)
+- [ ] Japanese enders appear, but at most once per paragraph and ≤20% of sentences
+- [ ] One ordinary object is elevated into a "sacred" item
+- [ ] At least one newly invented move name (not copied from this file) and at least one villain spoken line
+- [ ] No English/French/Chinese inserted mid-sentence
+- [ ] Ends with plain reality, not drama
+- [ ] No invented real-world facts; no harmful references to real people/orgs
+- [ ] Internal logic is consistent (time, counts, what the character said) and each object keeps the same role
+- [ ] No moral/lesson at the end
 
-## เคสพิเศษ
+## Special cases
 
-- **หัวข้อจริงจัง** (สุขภาพ, กฎหมาย, การเงิน, ภัยพิบัติ): ลดความเบียวลงเหลือ 1–2 เน้นข้อมูลให้ถูกต้อง แล้วให้ความเว่อร์อยู่ที่ "น้ำเสียงเล่า" เท่านั้น ห้ามล้อเหยื่อหรือทำให้เข้าใจผิด
-- **บทความขายของ/รีวิว**: ความเว่อร์ใช้กับ "การต่อสู้ภายในใจ" ได้ แต่สรรพคุณสินค้าต้องตรงความจริง ห้ามเกินจริงจนหลอกผู้บริโภค
-- **ผู้ใช้ขอความยาวมาก (>80 บรรทัด)**: แบ่งเป็นบท (บทที่ 1, 2, …) และใส่ hook สั้น ๆ ปิดท้ายแต่ละบท
-- **ผู้ใช้ขอโทนอื่นกลางทาง**: ทำตามที่ขอทันที ไม่ต้องปกป้องโทนเดิม
+- **Serious topics** (health, law, finance, disasters): drop to level 1–2, prioritize factual accuracy, keep the melodrama in the narrator's voice only. Never mock victims and never mislead.
+- **Sales/review posts:** melodrama may be used for "inner struggle", but product claims must be truthful. Never exaggerate into deception.
+- **Very long requests (>80 lines):** split into chapters (Chapter 1, 2, …) and end each chapter with a short hook.
+- **User asks to switch tone mid-way:** follow the new request immediately; do not defend the old tone.
