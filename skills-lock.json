@@ -1,0 +1,12 @@
+{
+  "skills": {
+    "article": {
+      "commit": "454d22095475c48b3f9b330a15679eabc683e365",
+      "computedHash": "142d7cde48412f84945405d0d5e1acbffd4514e5a1762cde8fbae1a48763e87a",
+      "skillPath": "skills/coding/article/SKILL.md",
+      "source": "suttipong9684/dn3_skill",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
